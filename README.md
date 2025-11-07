@@ -1,0 +1,2 @@
+# Intelligent-Log-Insights-API-Cloud-Native-Observability-Platform
+Developed an API-driven observability platform on Azure. Ingests and processes distributed logs, streaming to Log Analytics. Uses Service Bus &amp; Azure Functions for event processing. Features semantic search via Vector DB embeddings. Automates incident workflows with Logic Apps for conversational log queries and rapid root cause analysis.
